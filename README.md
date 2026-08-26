@@ -1,16 +1,65 @@
-## Hi there 👋
+# 👋 Hi, I'm Suthan
 
-<!--
-**suthankr177-collab/suthankr177-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring Data Analyst | Technology Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about learning technology, building practical projects, analyzing data, and continuously improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎯 About Me
+
+- 🔍 Interested in Data Analytics and Business Intelligence
+- 📊 Interested in dashboards, reporting, and data-driven insights
+- 💻 Building practical projects to improve my technical skills
+- 🌱 Continuously learning new technologies
+- 🚀 Interested in building real-world solutions
+
+---
+
+## 🛠️ Skills
+
+### 📊 Data & Analytics
+- SQL
+- Excel
+- Power BI
+- Data Analysis
+
+### 💻 Programming
+- Python
+
+### 🔧 Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 📊 Featured Projects
+
+> 🚧 Projects will be added here as I build and publish them.
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced SQL
+- Python for Data Analysis
+- Power BI
+- Data Visualization
+- Machine Learning
+
+---
+
+## 📈 GitHub
+
+I use GitHub to document my learning journey, build projects, and share practical solutions.
+
+---
+
+## 🤝 Connect With Me
+
+- 💻 GitHub: [@suthankr177-collab](https://github.com/suthankr177-collab)
+
+---
+
+### ⚡ Always Learning. Always Building. Always Improving.
